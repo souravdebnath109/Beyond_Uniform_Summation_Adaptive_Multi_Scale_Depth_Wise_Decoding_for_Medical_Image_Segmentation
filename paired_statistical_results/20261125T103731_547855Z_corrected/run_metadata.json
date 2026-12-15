@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "created_utc": "20261125T103731_547855Z",
+  "protocol": "corrected",
+  "datasets": [
+    {
+      "name": "ISIC2018",
+      "root": "./data/ISIC2018",
+      "baseline_checkpoint": "./pretrained_pth/1_EMCAD_v2_ISIC2018_best.pth",
+      "proposed_checkpoint": "./checkpoints/1_emcad_from_scratch_ISIC2018/1_emcad_from_scratch_ISIC2018_best.pth",
+      "mask_suffix": "_segmentation"
+    }
+  ],
+  "expected_datasets_for_holm": [
+    "ISIC2018"
+  ],
+  "holm_family": "per_metric",
+  "alpha": 0.05,
+  "seed": 42,
+  "device": "cuda",
+  "image_size": 352,
+  "batch_size": 1,
+  "num_workers": 4,
+  "color_image": true,
+  "encoder": "pvt_v2_b0",
+  "kernel_sizes": [
+    1,
+    3,
+    5
+  ],
+  "expansion_factor": 2,
+  "dw_parallel": true,
+  "add": true,
+  "lgag_ks": 3,
+  "activation": "relu6",
+  "prediction_threshold": 0.5,
+  "legacy_gt_threshold": 0.2,
+  "metric_smooth": 1e-06,
+  "save_prediction_masks": false,
+  "prediction_head": "P1",
+  "prediction_minmax": true,
+  "ground_truth": "native mask",
+  "ci_type": "two-sided unadjusted Student t confidence interval",
+  "test_unit": "image; assumes independent paired differences",
+  "training_seed_uncertainty": "not estimated by a fixed-checkpoint analysis",
+  "versions": {
+    "torch": "2.3.1+cu121",
+    "numpy": "1.22.4",
+    "pandas": "2.0.3",
+    "scipy": "1.10.1",
+    "opencv": "5.0.0"
+  },
+  "completed_datasets": [
+    {
+      "dataset": "ISIC2018",
+      "n_images": 1000,
+      "baseline": {
+        "checkpoint": "/mnt/c/Data_SSD/segmentation/EMCAD/pretrained_pth/1_EMCAD_v2_ISIC2018_best.pth",
+        "sha256": "8d8d770950adbcb153a1b58a3401c193b689a1c2cdd20afa15e7ad22516b3d0f",
+        "parameters": 3916795
+      },
+      "proposed": {
+        "checkpoint": "/mnt/c/Data_SSD/segmentation/EMCAD/checkpoints/1_emcad_from_scratch_ISIC2018/1_emcad_from_scratch_ISIC2018_best.pth",
+        "sha256": "0cea3ec7470e3994725d70f481447c413acb97745362cadcbafd6a9a9a994721",
+        "parameters": 3916807
+      },
+      "parameter_difference": 12
+    }
+  ],
+  "holm_applied": true
+}

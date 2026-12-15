@@ -1,0 +1,43 @@
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+model_pth/
+pretrained_pth/
+
+# Datasets
+data/
+
+# Training logs
+logs/
+runs/
+wandb/
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Windows files
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Secrets
+.env
+.env.local
+
+# Jupyter cache
+.ipynb_checkpoints/

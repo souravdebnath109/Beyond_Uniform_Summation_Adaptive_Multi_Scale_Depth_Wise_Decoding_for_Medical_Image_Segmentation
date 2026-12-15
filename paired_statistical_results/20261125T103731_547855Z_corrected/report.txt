@@ -1,0 +1,10 @@
+Scores: percent; paired differences, SD, SE and CI: percentage points.
+Confidence intervals are nominal (not multiplicity-adjusted).
+Holm correction requires every prespecified dataset in this run.
+Image-level inference assumes independent paired differences; use a
+patient/sequence-level analysis for correlated frames.
+Statistical significance does not establish clinical relevance.
+
+ dataset metric    N  baseline_mean_pct  proposed_mean_pct  mean_difference_pp  ci_lower_pp  ci_upper_pp  t_statistic    p_raw   p_holm interpretation_raw interpretation_holm
+ISIC2018   Dice 1000            88.0548            87.8136           -0.241285    -0.868159     0.385589    -0.755308 0.450242 0.450242    Not significant     Not significant
+ISIC2018    IoU 1000            80.3774            80.2266           -0.150807    -0.878285     0.576671    -0.406795 0.684246 0.684246    Not significant     Not significant
